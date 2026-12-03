@@ -1,0 +1,24 @@
+---
+title: "Comments"
+subtitle: "Share Community Feedback "
+---
+
+```{=html}
+<style>.nav-page-next{display:none}</style>
+```
+
+## Submit a comment
+
+Tell us which section your comment is about and what you want us to know! Please ensure comments are constructive, we will review feedback annually before preparing the next report. 
+
+- [Conservation & Land Use](conservation-land-use.qmd)
+- [Climate](climate.qmd)
+- [Energy](energy.qmd)
+- [Air](air.qmd)
+- [Water](water.qmd)
+- [Waste](waste.qmd)
+- [Civic Engagement](civic-engagement.qmd)
+- [Natural Hazards](natural-hazards.qmd)
+
+[Open the comment form](https://forms.gle/YOUR-FORM-ID){.btn .btn-primary} 
+

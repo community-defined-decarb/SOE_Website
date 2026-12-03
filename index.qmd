@@ -1,0 +1,103 @@
+---
+title: "State of the Environment"
+subtitle: "Norfolk County, MA · 2026"
+---
+
+A tailored overview of our local environment, researched, written, and led by student authors.
+
+
+[Start reading](conservation-land-use.qmd){.btn .btn-primary}
+
+<div class="soe-strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+## About the report
+
+The SOE is inspired by the Council for Environmental Quality's annual reports published between 1970 and 1997. We use open-source data to compare trends at the local, state, and regional level for various environmental indicators in preparation for an annual state of the environment conference, which brings together public stakeholders, academics, and decisionmakers to discuss the State of the Environment.
+
+The 2026 SOE was produced by undergraduate students at Wellesley and Olin College enrolled in *ES-314: Geographies of Climate Resilience*. Each section was researched and authored by an individual student. 
+
+## Explore the report
+
+::: {.soe-cards}
+::: {.soe-card .blue}
+<p class="pageno">01</p>
+
+### [Introduction](conservation-land-use.qmd)
+
+More about the history of SOE reports, our methodology, and scales of interest.
+:::
+:::
+
+::: {.soe-cards}
+::: {.soe-card .olive}
+<p class="pageno">02</p>
+
+### [Conservation & Land Use](conservation-land-use.qmd)
+
+Protected lands, habitat, biodiversity, open space, and development patterns.
+:::
+
+::: {.soe-card .orange}
+<p class="pageno">03</p>
+
+### [Climate](climate.qmd)
+
+Temperature, precipitation, greenhouse gas emissions, and climate goals.
+:::
+
+::: {.soe-card .red}
+<p class="pageno">04</p>
+
+### [Energy](energy.qmd)
+
+Electricity and fuel use, renewables, efficiency, and energy access.
+:::
+
+::: {.soe-card .blue}
+<p class="pageno">05</p>
+
+### [Air](air.qmd)
+
+Air quality, pollutants, emission sources, and health impacts.
+:::
+
+::: {.soe-card .blue}
+<p class="pageno">06</p>
+
+### [Water](water.qmd)
+
+Drinking water, surface and groundwater, and stormwater.
+:::
+
+::: {.soe-card .olive}
+<p class="pageno">07</p>
+
+### [Waste](waste.qmd)
+
+Solid waste, recycling, composting, and hazardous materials.
+:::
+
+::: {.soe-card .orange}
+<p class="pageno">08</p>
+
+### [Civic Engagement](civic-engagement.qmd)
+
+Public participation, community organizations, volunteering, and environmental justice.
+:::
+
+::: {.soe-card .red}
+<p class="pageno">09</p>
+
+### [Natural Hazards](natural-hazards.qmd)
+
+Flooding, wildfire, extreme heat, storms, and community preparedness.
+:::
+
+:::
+
+## Downloads
+
+Find the PDFs in the **Downloads** section of the sidebar.
+
+- **Full Report:** Access the full 2026 report as a PDF.
+- **Counter-Cultures Zine:** Access issue 01 of the Counter-Cultures Zine as a PDF. 

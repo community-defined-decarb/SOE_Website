@@ -1,0 +1,39 @@
+# SOE brand kit: https://mariahdaniellecaballero.github.io/ES-314/soe_brand.html
+meta:
+  name: State of the Environment
+
+color:
+  palette:
+    red: "#DD5A54"
+    blush: "#EDBFB2"
+    orange: "#EC940C"
+    blue: "#608ED8"
+    olive: "#737F2E"
+    forest: "#283523"
+    paper: "#FBF5F1"
+  foreground: forest
+  background: paper
+  primary: forest
+  secondary: olive
+  success: olive
+  info: blue
+  warning: orange
+  danger: red
+
+typography:
+  fonts:
+    - family: Fraunces
+      source: google
+      weight: [400, 700]
+      style: [normal, italic]
+    - family: Manrope
+      source: google
+      weight: [400, 600, 700]
+  base:
+    family: Manrope
+    size: 1rem
+  headings:
+    family: Fraunces
+    weight: 700
+  link:
+    color: forest

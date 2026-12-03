@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: docs          # GitHub Pages: Settings > Pages > main branch, /docs folder
+  resources:
+    - assets/*.pdf          # copies your PDF(s) into the published site
+
+website:
+  title: "State of the Environment"
+  page-navigation: true     # previous / next links at the bottom of each page
+  navbar:
+    background: primary
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - href: index.qmd
+        text: Introduction
+      - section: "Report sections"
+        contents:
+          - introduction.qmd
+          - conservation-land-use.qmd
+          - climate.qmd
+          - energy.qmd
+          - air.qmd
+          - water.qmd
+          - waste.qmd
+          - civic-engagement.qmd
+          - natural-hazards.qmd
+      - href: comments.qmd
+        text: Comments
+      - section: "Downloads"
+        contents:
+          - text: "Full Report (PDF)"
+            href: assets/State-of-the-Environment-Report.pdf
+          - text: "Counter-Cultures Zine (PDF)"
+            href: assets/Counter-Cultures-Zine.pdf
+  page-footer:
+    left: "Norfolk County, MA · 2026"
+    right: "Last updated: December 2026"
+
+format:
+  html:
+    theme: default          # colors and fonts come from _brand.yml
+    css: styles.css
+    toc: true
+    toc-title: "On this page"
+    title-block-banner: "#737F2E"
+    title-block-banner-color: "#283523"
+    smooth-scroll: true

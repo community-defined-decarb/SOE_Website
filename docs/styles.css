@@ -1,0 +1,51 @@
+/* Extra styling on top of _brand.yml (SOE brand kit) */
+:root{
+  --soe-red:#DD5A54; --soe-blush:#EDBFB2; --soe-orange:#EC940C;
+  --soe-blue:#608ED8; --soe-olive:#737F2E; --soe-forest:#283523;
+}
+
+/* Titles: Fraunces; subtitle italic; captions Manrope small */
+.quarto-title-block .quarto-title h1.title{font-family:"Fraunces",Georgia,serif;font-weight:700}
+.quarto-title-block .subtitle{font-style:italic}
+figcaption,.figure-caption,.caption,.sources{font-size:.8rem}
+
+/* Links */
+#quarto-document-content a:not(.btn){text-decoration:underline;text-decoration-color:var(--soe-red);text-decoration-thickness:2px;text-underline-offset:.2em}
+#quarto-document-content a:not(.btn):hover{background:var(--soe-blush)}
+
+/* Navbar + sidebar accents */
+.navbar{border-bottom:.35rem solid var(--soe-red)}
+.sidebar nav[role=doc-toc] ul>li>a.active,.sidebar-item .active{color:var(--soe-red)!important;font-weight:700}
+
+/* Brand color strip */
+.soe-strip{display:flex;height:.6rem;margin:1.5rem 0}
+.soe-strip span{flex:1}
+.soe-strip span:nth-child(1){background:var(--soe-red)} .soe-strip span:nth-child(2){background:var(--soe-blush)}
+.soe-strip span:nth-child(3){background:var(--soe-orange)} .soe-strip span:nth-child(4){background:var(--soe-blue)}
+.soe-strip span:nth-child(5){background:var(--soe-olive)} .soe-strip span:nth-child(6){background:var(--soe-forest)}
+
+/* Section cards on the landing page */
+.soe-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1rem;margin:1.25rem 0}
+.soe-card{position:relative;background:#fff;border:2px solid var(--soe-forest);border-top:.5rem solid var(--soe-red);border-radius:.4rem;padding:.9rem 1.1rem 1.1rem}
+.soe-card.olive{border-top-color:var(--soe-olive)} .soe-card.orange{border-top-color:var(--soe-orange)}
+.soe-card.blue{border-top-color:var(--soe-blue)} .soe-card.red{border-top-color:var(--soe-red)}
+.soe-card:hover{background:var(--soe-blush)}
+.soe-card .pageno{font-family:"Fraunces",Georgia,serif;font-size:1.25rem;font-weight:700;margin:0}
+.soe-card h3{margin:.1rem 0 .35rem;font-size:1.2rem;font-weight:700;border:0;padding:0}
+.soe-card p{margin:0;font-size:.95rem}
+.soe-card a{text-decoration:none!important;color:inherit}
+.soe-card a:hover{background:none!important}
+.soe-card a::after{content:"";position:absolute;inset:0}   /* whole card is clickable */
+
+/* Placeholder figure box */
+.placeholder{display:flex;align-items:center;justify-content:center;min-height:14rem;border:2px dashed var(--soe-forest);background:#fff;font-style:italic;margin:1rem 0}
+
+/* Tables */
+table thead th{background:var(--soe-forest);color:#fff;font-family:"Fraunces",Georgia,serif}
+table{border:1.5px solid var(--soe-forest)}
+
+.note{font-size:.9rem;font-style:italic}
+.quarto-title-block .quarto-title-breadcrumbs a,.quarto-title-block .breadcrumb-item,.quarto-title-block .breadcrumb-item::before{color:var(--soe-forest)!important}
+caption,.table caption,.quarto-figure figcaption{color:var(--soe-forest)!important}
+div.callout.callout-style-simple.callout-note{border-left-color:var(--soe-red)!important}
+.soe-card a{text-decoration:none!important}
