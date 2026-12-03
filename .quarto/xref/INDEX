@@ -1,0 +1,35 @@
+{
+  "index.qmd": {
+    "index.html": "a23dc8fe"
+  },
+  "comments.qmd": {
+    "comments.html": "34936310"
+  },
+  "waste.qmd": {
+    "waste.html": "3cee02c9"
+  },
+  "energy.qmd": {
+    "energy.html": "ed1d8dfb"
+  },
+  "civic-engagement.qmd": {
+    "civic-engagement.html": "f40998a2"
+  },
+  "climate.qmd": {
+    "climate.html": "74bc073d"
+  },
+  "air.qmd": {
+    "air.html": "f903f8af"
+  },
+  "introduction.qmd": {
+    "introduction.html": "795fee8c"
+  },
+  "conservation-land-use.qmd": {
+    "conservation-land-use.html": "871f5694"
+  },
+  "natural-hazards.qmd": {
+    "natural-hazards.html": "1dd9822f"
+  },
+  "water.qmd": {
+    "water.html": "54484f93"
+  }
+}
