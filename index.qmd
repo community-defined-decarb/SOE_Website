@@ -1,0 +1,28 @@
+---
+title: "State of the Environment"
+subtitle: "Norfolk County, MA · 2026"
+---
+
+A tailored overview of our local environment, researched, written, and led by student authors.
+
+
+[Start reading](introduction.qmd){.btn .btn-primary}
+
+<div class="soe-strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+
+![ Detroit Publishing Co. (c. 1875 - 1931). Lake Waban [Graphic]. Wellesley College Archives Image Gallery. Wellesley College.](images/postcard.jpg)
+
+## About the report
+
+The SOE is inspired by the Council for Environmental Quality's annual reports published between 1970 and 1997. We use open-source data to compare trends at the local, state, and regional level for various environmental indicators in preparation for an annual state of the environment conference, which brings together public stakeholders, academics, and decisionmakers to discuss the State of the Environment.
+
+The 2026 SOE was produced by undergraduate students at Wellesley and Olin College enrolled in *ES-314: Geographies of Climate Resilience*. Each section was researched and authored by an individual student. 
+
+
+## Downloads
+
+Find the PDFs in the **Downloads** section of the sidebar.
+
+- **Full Report:** Access the full 2026 report as a PDF.
+- **Counter-Cultures Zine:** Access issue 01 of the Counter-Cultures Zine as a PDF. 
