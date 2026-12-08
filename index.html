@@ -260,7 +260,6 @@ background: #737F2E;
    
   <ul>
   <li><a href="#about-the-report" id="toc-about-the-report" class="nav-link active" data-scroll-target="#about-the-report">About the report</a></li>
-  <li><a href="#explore-the-report" id="toc-explore-the-report" class="nav-link" data-scroll-target="#explore-the-report">Explore the report</a></li>
   <li><a href="#downloads" id="toc-downloads" class="nav-link" data-scroll-target="#downloads">Downloads</a></li>
   </ul>
 </nav>
@@ -273,102 +272,20 @@ background: #737F2E;
 
 
 <p>A tailored overview of our local environment, researched, written, and led by student authors.</p>
-<p><a href="./conservation-land-use.html" class="btn btn-primary">Start reading</a></p>
+<p><a href="./introduction.html" class="btn btn-primary">Start reading</a></p>
 <div class="soe-strip" aria-hidden="true">
 <span></span><span></span><span></span><span></span><span></span><span></span>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/postcard.jpg" class="img-fluid figure-img"></p>
+<figcaption>Detroit Publishing Co.&nbsp;(c.&nbsp;1875 - 1931). Lake Waban [Graphic]. Wellesley College Archives Image Gallery. Wellesley College.</figcaption>
+</figure>
 </div>
 <section id="about-the-report" class="level2">
 <h2 class="anchored" data-anchor-id="about-the-report">About the report</h2>
 <p>The SOE is inspired by the Council for Environmental Quality’s annual reports published between 1970 and 1997. We use open-source data to compare trends at the local, state, and regional level for various environmental indicators in preparation for an annual state of the environment conference, which brings together public stakeholders, academics, and decisionmakers to discuss the State of the Environment.</p>
 <p>The 2026 SOE was produced by undergraduate students at Wellesley and Olin College enrolled in <em>ES-314: Geographies of Climate Resilience</em>. Each section was researched and authored by an individual student.</p>
-</section>
-<section id="explore-the-report" class="level2">
-<h2 class="anchored" data-anchor-id="explore-the-report">Explore the report</h2>
-<div class="soe-cards">
-<div class="soe-card blue">
-<p class="pageno">
-01
-</p>
-<section id="introduction" class="level3">
-<h3 class="anchored" data-anchor-id="introduction"><a href="./conservation-land-use.html">Introduction</a></h3>
-<p>More about the history of SOE reports, our methodology, and scales of interest.</p>
-</section>
-</div>
-</div>
-<div class="soe-cards">
-<div class="soe-card olive">
-<p class="pageno">
-02
-</p>
-<section id="conservation-land-use" class="level3">
-<h3 class="anchored" data-anchor-id="conservation-land-use"><a href="./conservation-land-use.html">Conservation &amp; Land Use</a></h3>
-<p>Protected lands, habitat, biodiversity, open space, and development patterns.</p>
-</section>
-</div>
-<div class="soe-card orange">
-<p class="pageno">
-03
-</p>
-<section id="climate" class="level3">
-<h3 class="anchored" data-anchor-id="climate"><a href="./climate.html">Climate</a></h3>
-<p>Temperature, precipitation, greenhouse gas emissions, and climate goals.</p>
-</section>
-</div>
-<div class="soe-card red">
-<p class="pageno">
-04
-</p>
-<section id="energy" class="level3">
-<h3 class="anchored" data-anchor-id="energy"><a href="./energy.html">Energy</a></h3>
-<p>Electricity and fuel use, renewables, efficiency, and energy access.</p>
-</section>
-</div>
-<div class="soe-card blue">
-<p class="pageno">
-05
-</p>
-<section id="air" class="level3">
-<h3 class="anchored" data-anchor-id="air"><a href="./air.html">Air</a></h3>
-<p>Air quality, pollutants, emission sources, and health impacts.</p>
-</section>
-</div>
-<div class="soe-card blue">
-<p class="pageno">
-06
-</p>
-<section id="water" class="level3">
-<h3 class="anchored" data-anchor-id="water"><a href="./water.html">Water</a></h3>
-<p>Drinking water, surface and groundwater, and stormwater.</p>
-</section>
-</div>
-<div class="soe-card olive">
-<p class="pageno">
-07
-</p>
-<section id="waste" class="level3">
-<h3 class="anchored" data-anchor-id="waste"><a href="./waste.html">Waste</a></h3>
-<p>Solid waste, recycling, composting, and hazardous materials.</p>
-</section>
-</div>
-<div class="soe-card orange">
-<p class="pageno">
-08
-</p>
-<section id="civic-engagement" class="level3">
-<h3 class="anchored" data-anchor-id="civic-engagement"><a href="./civic-engagement.html">Civic Engagement</a></h3>
-<p>Public participation, community organizations, volunteering, and environmental justice.</p>
-</section>
-</div>
-<div class="soe-card red">
-<p class="pageno">
-09
-</p>
-<section id="natural-hazards" class="level3">
-<h3 class="anchored" data-anchor-id="natural-hazards"><a href="./natural-hazards.html">Natural Hazards</a></h3>
-<p>Flooding, wildfire, extreme heat, storms, and community preparedness.</p>
-</section>
-</div>
-</div>
 </section>
 <section id="downloads" class="level2">
 <h2 class="anchored" data-anchor-id="downloads">Downloads</h2>
@@ -454,7 +371,7 @@ background: #737F2E;
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/community-defined-decarb\.github\.io\/SOE_Website\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
